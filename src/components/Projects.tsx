@@ -6,14 +6,15 @@ const projects = [
     title: "AIDOS v2 - AI-Driven Optimization of Solar Energy Systems",
     description: "Production web app, REST APIs, and n8n end-to-end automation pipeline.",
     tags: ["Web App", "REST API", "n8n", "Automation"],
-    icon: <Activity className="h-6 w-6 text-emerald-400" />
+    icon: <Activity className="h-6 w-6 text-emerald-400" />,
+    link:  "https://didactic-sniffle-ff2uzlxe4-shezin1.vercel.app"
   },
   {
     title: "AIDOS v1 - Intelligent Solar Management",
     description: "Hybrid LSTM + Genetic Algorithm framework, NASA POWER database processing. Officially published independently on Zenodo.",
     tags: ["LSTM", "Genetic Algorithm", "NASA POWER", "Research Publication"],
     icon: <Cpu className="h-6 w-6 text-cyan-400" />,
-    link: "https://zenodo.org" // placeholder, since DOI link isn't specified precisely
+    link: "https://doi.org/10.5281/zenodo.18359424" 
   }
 ];
 
